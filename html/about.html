@@ -12,47 +12,38 @@
 <link href="https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <link rel="icon" href="../images/Logo-design-studio-YM-1000-1000.png" type="image/png">
     <!-- <script type="module" src="../js/translate.js" defer></script> -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
     <link rel="stylesheet" href="../css/styles.css" />
-    <link rel="stylesheet" href="../css/stylecarusel.css">
     <link rel="stylesheet" href="../css/about.css">
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-    />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   </head>
   <body>
     <header class="container" id="section1">
       <nav class="navbar fixed-top navbar-expand-lg " style="background-color: white; padding-left: 6%; padding-right: 6%;">
         <a class="navbar-brand" href="../index.html">
-          <img class="logo" src="../images/Logo-design-studio-YM-1000-1000.png" />
+          <img class="logo" src="../images/Logo-design-studio-YM-1000-1000.png" alt="Yuliia Mykhailenko" />
         </a>
-        <a
+        <button
         id="navbar-toggler"
         class="navbar-toggler"
         type="button"
-        data-toggle="collapse"
-        data-target="#navbarTogglerDemo03"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarTogglerDemo03"
         aria-controls="navbarTogglerDemo03"
         aria-expanded="false"
         aria-label="Toggle navigation"
         style="border: none !important;"
       >
         <i class="bi bi-list" style="font-size: 2rem; color: rgb(0, 0, 0);" ></i>
-      </a>
+      </button>
 
         <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
-          <ul class="navbar-nav ml-auto mt-2 mt-lg-0 align-items: center;">
+          <ul class="navbar-nav ms-auto mt-2 mt-lg-0 align-items: center;">
             <li class="nav-item">
               <a id="portfolio" class="nav-link nav-allblack" href="../index.html">PORTFOLIO</a>
             </li>
@@ -72,7 +63,7 @@
               <a
                 class="nav-link no-underline nav-allblack"  
                 href="https://www.facebook.com/share/r/B4MegvRd9iLP6rMq/?mibextid=WC7FNe">
-                <img src="../images/icons/SM-Facebook.svg" loading="lazy" width="24px" height="24px" alt="Facebook Icon">
+                <img src="../images/icons/SM-Facebook.svg" loading="lazy" width="24" height="24" alt="Facebook Icon">
               </a>
             </li>
 
@@ -81,7 +72,7 @@
               <a class="nav-link no-underline nav-allblack"  
                 href="https://www.facebook.com/profile.php?id=100013528336978"
                 >
-                <img src="../images/icons/SM-instagram.svg" loading="lazy" width="24px" height="24px" alt="Instagram Icon">
+                <img src="../images/icons/SM-instagram.svg" loading="lazy" width="24" height="24" alt="Instagram Icon">
                 
               </a>
             </li>
@@ -102,11 +93,12 @@
       </nav>
 
     </header>
+    <main>
         
     <section class="gallery">
       <div class="home-photography">
         <div class="head-photo" style="background-image: url('../images/moodboard 1.jpg');">
-          <h2 class="centered-text head-text">DESIGN FOR LIVING</h2>
+          <h1 class="centered-text head-text">DESIGN FOR LIVING</h1>
       </div>
       </div>
     </section>
@@ -181,12 +173,12 @@ które są przytulne, piękne i funkcjonalne.”
       <p class="opinie">OPINIE</p>
     </div>
 
-    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
       <ol class="carousel-indicators">
-        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
-        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
-        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
-        <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
+        <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></li>
+        <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></li>
+        <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></li>
+        <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></li>
         
       </ol>
       <div class="carousel-inner" style="background-color: rgba(0, 0, 0, 0.4); /* Black color with 40% opacity */
@@ -265,13 +257,13 @@ które są przytulne, piękne i funkcjonalne.”
           </div>
         </div>
       </div>
-      <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+      <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="sr-only">Previous</span>
+        <span class="visually-hidden">Previous</span>
       </a>
-      <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+      <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="sr-only">Next</span>
+        <span class="visually-hidden">Next</span>
       </a>
     </div>
     
@@ -289,7 +281,9 @@ które są przytulne, piękne i funkcjonalne.”
   <img class="arrow_up" src="../images/icons/Arrow_Up.svg" alt="up">
   </a>
   <hr class="footer_hr">
-  <footer
+  </section>
+  </main>
+    <footer
  class="d-flex flex-wrap justify-content-between align-items-center container;"
   style="width: 80%; padding-bottom: 20px; margin: 0 auto;"
 >
@@ -299,16 +293,15 @@ które są przytulne, piękne i funkcjonalne.”
   <ul class="nav justify-content-center justify-content-md-end list-unstyled d-flex">
       <li class="">
           <a class="text-muted nav-link" href="https://www.facebook.com/profile.php?id=100075905105494&sk=reels_tab">
-              <img src="../images/icons/SM-Facebookc.svg" loading="lazy" width="24px" height="24px" alt="Facebook Icon">
+              <img src="../images/icons/SM-Facebookc.svg" loading="lazy" width="24" height="24" alt="Facebook Icon">
           </a>
       </li>
       <li class="ms-3">
           <a class="text-muted nav-link" href="https://www.instagram.com/interior_yulia/">
-              <img src="../images/icons/SM-instagramc.svg" loading="lazy" width="24px" height="24px" alt="Instagram Icon">
+              <img src="../images/icons/SM-instagramc.svg" loading="lazy" width="24" height="24" alt="Instagram Icon">
           </a>
       </li>
   </ul>
 </footer>
-</section>  
   </body>
 </html>

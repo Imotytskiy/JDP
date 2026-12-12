@@ -56,8 +56,3 @@ document.getElementById('navbar-toggler').addEventListener('click', function() {
       }
     }, 0);
   });
-
-  const container = document.getElementById("myPanzoom");
-const options = { click: "toggleCover" };
-
-new Panzoom(container, options);

@@ -1,130 +1,68 @@
-const html = document.querySelector('html');
-html.setAttribute('data-bs-theme', 'dark');
+const dialog = document.querySelector("#lightbox-modal");
+const links = [...document.querySelectorAll(".gallery-item")];
+const photo = dialog.querySelector("img");
+const status = dialog.querySelector("[data-status]");
+const fullscreen = dialog.querySelector("[data-fullscreen]");
+let current = 0;
+let opener;
+let touchStart;
 
-document.addEventListener('DOMContentLoaded', () => {
-  // --- Create LightBox
-  const galleryGrid = document.querySelector(".gallery-grid");
-  const links = galleryGrid.querySelectorAll("a");
-  const imgs = galleryGrid.querySelectorAll("img");
-  const lightboxModal = document.getElementById("lightbox-modal");
-  const bsModal = new bootstrap.Modal(lightboxModal);
-  const modalBody = lightboxModal.querySelector(".lightbox-content");
+function show(index) {
+  current = (index + links.length) % links.length;
+  const link = links[current];
+  photo.src = link.href;
+  photo.alt = link.querySelector("img").alt || `Zdjęcie projektu ${current + 1}`;
+  status.textContent = `${current + 1} / ${links.length}`;
+}
 
-  function createCaption (caption) {
-    return `<div class="carousel-caption d-none d-md-block">
-        <h4 class="m-0">${caption}</h4>
-      </div>`;
-  }
-
-  function createIndicators (img) {
-    let markup = "", i, len;
-
-    const countSlides = links.length;
-    const parentCol = img.closest('.col');
-    const curIndex = [...parentCol.parentElement.children].indexOf(parentCol);
-
-    for (i = 0, len = countSlides; i < len; i++) {
-      markup += `
-        <button type="button" data-bs-target="#lightboxCarousel"
-          data-bs-slide-to="${i}"
-          ${i === curIndex ? 'class="active" aria-current="true"' : ''}
-          aria-label="Slide ${i + 1}">
-        </button>`;
-    }
-
-    return markup;
-  }
-
-  function createSlides (img) {
-    let markup = "";
-    const currentImgSrc = img.closest('.gallery-item').getAttribute("href");
-
-    for (const img of imgs) {
-      const imgSrc = img.closest('.gallery-item').getAttribute("href");
-      const imgAlt = img.getAttribute("alt");
-
-      markup += `
-        <div class="carousel-item${currentImgSrc === imgSrc ? " active" : ""}">
-          <img class="d-block img-fluid w-100" src=${imgSrc} alt="${imgAlt}">
-          ${imgAlt ? createCaption(imgAlt) : ""}
-        </div>`;
-    }
-
-    return markup;
-  }
-
-  function createCarousel (img) {
-    const markup = `
-      <!-- Lightbox Carousel -->
-      <div id="lightboxCarousel" class="carousel slide carousel-fade" data-bs-ride="true">
-        <!-- Indicators/dots -->
-        <div class="carousel-indicators">
-          ${createIndicators(img)}
-        </div>
-        <!-- Wrapper for Slides -->
-        <div class="carousel-inner justify-content-center mx-auto">
-          ${createSlides(img)}
-        </div>
-        <!-- Controls/icons -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#lightboxCarousel" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#lightboxCarousel" data-bs-slide="next">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
-      </div>
-      `;
-
-    modalBody.innerHTML = markup;
-  }
-
-  for (const link of links) {
-    link.addEventListener("click", function (e) {
-      e.preventDefault();
-      const currentImg = link.querySelector("img");
-      const lightboxCarousel = document.getElementById("lightboxCarousel");
-
-      if (lightboxCarousel) {
-        const parentCol = link.closest('.col');
-        const index = [...parentCol.parentElement.children].indexOf(parentCol);
-
-        const bsCarousel = new bootstrap.Carousel(lightboxCarousel);
-        bsCarousel.to(index);
-      } else {
-        createCarousel(currentImg);
-      }
-
-      bsModal.show();
-    });
-  }
-
-  // --- Support Fullscreen
-  const fsEnlarge = document.querySelector(".btn-fullscreen-enlarge");
-  const fsExit = document.querySelector(".btn-fullscreen-exit");
-
-  function enterFS () {
-    lightboxModal.requestFullscreen().then({}).catch(err => {
-      alert(`Error attempting to enable full-screen mode: ${err.message} (${err.name})`);
-    });
-    fsEnlarge.classList.toggle("d-none");
-    fsExit.classList.toggle("d-none");
-  }
-
-  function exitFS () {
-    document.exitFullscreen();
-    fsExit.classList.toggle("d-none");
-    fsEnlarge.classList.toggle("d-none");
-  }
-
-  fsEnlarge.addEventListener("click", (e) => {
-    e.preventDefault();
-    enterFS();
+for (const [index, link] of links.entries()) {
+  link.setAttribute("aria-haspopup", "dialog");
+  if (!link.querySelector("img").alt) link.setAttribute("aria-label", `Otwórz zdjęcie ${index + 1}`);
+  link.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    opener = link;
+    show(index);
+    dialog.showModal();
   });
+}
 
-  fsExit.addEventListener("click", (e) => {
-    e.preventDefault();
-    exitFS();
-  });
-})
+dialog.querySelector("[data-prev]").addEventListener("click", () => show(current - 1));
+dialog.querySelector("[data-next]").addEventListener("click", () => show(current + 1));
+dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
+dialog.addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  show(current + (event.key === "ArrowRight" ? 1 : -1));
+});
+photo.addEventListener("touchstart", (event) => {
+  const point = event.touches[0];
+  touchStart = event.touches.length === 1 ? [point.clientX, point.clientY] : undefined;
+}, { passive: true });
+photo.addEventListener("touchend", (event) => {
+  if (!touchStart) return;
+  const point = event.changedTouches[0];
+  const delta = point.clientX - touchStart[0];
+  if (Math.abs(delta) > 48 && Math.abs(delta) > Math.abs(point.clientY - touchStart[1])) {
+    show(current + (delta < 0 ? 1 : -1));
+  }
+  touchStart = undefined;
+});
+photo.addEventListener("touchcancel", () => { touchStart = undefined; });
+fullscreen.hidden = !document.fullscreenEnabled;
+fullscreen.addEventListener("click", async () => {
+  try {
+    if (document.fullscreenElement === dialog) await document.exitFullscreen();
+    else await dialog.requestFullscreen();
+  } catch {
+    status.textContent = "Pełny ekran jest niedostępny.";
+  }
+});
+document.addEventListener("fullscreenchange", () => {
+  fullscreen.textContent = document.fullscreenElement === dialog ? "Zakończ pełny ekran" : "Pełny ekran";
+});
+dialog.addEventListener("close", async () => {
+  if (document.fullscreenElement === dialog) await document.exitFullscreen().catch(() => {});
+  touchStart = undefined;
+  opener?.focus();
+});

@@ -124,3 +124,20 @@
     fill: currentcolor;
   }
   
+#lightbox-modal {
+  box-sizing: border-box;
+  width: min(96vw, 100rem);
+  max-width: none;
+  max-height: 96dvh;
+  margin: auto;
+  padding: 1rem;
+  border: 0;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+
+#lightbox-modal::backdrop { background: rgb(0 0 0 / 86%); }
+#lightbox-modal button { margin: .25rem; min-height: 44px; }
+#lightbox-modal img { display: block; max-width: 100%; max-height: 76dvh; margin: auto; object-fit: contain; }
+#lightbox-modal p { margin: .4rem 0 0; }
