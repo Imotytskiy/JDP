@@ -17,6 +17,7 @@ module.exports = {
         "categories:accessibility": ["error", { minScore: 0.95, aggregationMethod: "median" }],
         "categories:best-practices": ["error", { minScore: 0.95, aggregationMethod: "median" }],
         "categories:seo": ["error", { minScore: 0.95, aggregationMethod: "median" }],
+        "cumulative-layout-shift": ["error", { maxNumericValue: 0.1, aggregationMethod: "median" }],
       },
     },
     upload: { target: "filesystem", outputDir: ".lighthouseci/report" },
