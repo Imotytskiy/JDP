@@ -1,0 +1,17 @@
+---
+import { email, facebook, instagram, owner, sitePath } from "../lib/site";
+---
+<footer class="site-footer">
+  <div class="frame footer-inner">
+    <a class="wordmark" href={sitePath()}>
+      <span>{owner}</span>
+      <span>Studio projektowania wnętrz</span>
+    </a>
+    <nav aria-label="Kontakt i informacje">
+      <a href={`mailto:${email}`}>E-mail</a>
+      <a href={instagram}>Instagram</a>
+      <a href={facebook}>Facebook</a>
+      <a href={sitePath("polityka-prywatnosci.pdf")}>Polityka prywatności <span class="file-type">(PDF)</span></a>
+    </nav>
+  </div>
+</footer>

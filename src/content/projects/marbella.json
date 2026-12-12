@@ -1,0 +1,93 @@
+{
+  "title": "Art Bakery & Wine",
+  "location": "Marbella, Hiszpania",
+  "year": "2022",
+  "type": "Wnętrze komercyjne",
+  "order": 4,
+  "summary": "Projekt wnętrza restauracji i piekarni Art Bakery & Wine w Marbelli. Zobacz lokal przed remontem, wizualizacje i realizację.",
+  "cover": {
+    "src": "viz_3d/ren_2.png",
+    "alt": "Podświetlana lada Art Bakery & Wine pod szklanymi lampami"
+  },
+  "paragraphs": [
+    "Bardzo przytulna restauracja @artbakery_wine z piekarnią, szalonymi autorskimi deserami szefa kuchni, winem i przyjemną atmosferą w Marbelli, Hiszpanii.",
+    "Projekt został zrealizowany zdalnie w najkrótszym możliwym czasie, z uwzględnieniem wszystkich życzeń klientów i specyfiki lokalnego rynku materiałów."
+  ],
+  "groups": [
+    {
+      "title": "Przed renowacją",
+      "photos": [
+        {
+          "src": "marbella/Group 17.png",
+          "alt": "Zestawienie zdjęć wejścia i wnętrza przed remontem"
+        },
+        {
+          "src": "marbella/Group 18.png",
+          "alt": "Zestawienie zdjęć sali przed remontem"
+        }
+      ]
+    },
+    {
+      "title": "Wizualizacje 3D",
+      "photos": [
+        {
+          "src": "viz_3d/out_3_site.png",
+          "alt": "Wizualizacja frontowej elewacji lokalu"
+        },
+        {
+          "src": "viz_3d/out_site.png",
+          "alt": "Wizualizacja wejścia i ogródka"
+        },
+        {
+          "src": "viz_3d/out_2_site.png",
+          "alt": "Wizualizacja stolików na zewnętrznym tarasie"
+        },
+        {
+          "src": "viz_3d/5_site.png",
+          "alt": "Wizualizacja sali w wieczornym świetle"
+        },
+        {
+          "src": "viz_3d/2_site.png",
+          "alt": "Wizualizacja sali z turkusowymi fotelami"
+        },
+        {
+          "src": "viz_3d/1_site.png",
+          "alt": "Wizualizacja witryny cukierniczej i lamp"
+        },
+        {
+          "src": "marbella/2_cr 1.png",
+          "alt": "Łazienka z okrągłym lustrem i różową okładziną"
+        },
+        {
+          "src": "marbella/4_cr 1.png",
+          "alt": "Umywalka na tle jasnej boazerii"
+        },
+        {
+          "src": "marbella/7.jpg",
+          "alt": "Turkusowa wnęka z umywalką"
+        },
+        {
+          "src": "marbella/8.jpg",
+          "alt": "Toaleta z turkusowymi płytkami"
+        }
+      ]
+    },
+    {
+      "title": "Po renowacji",
+      "photos": [
+        {
+          "src": "viz_3d/ren_2.png",
+          "alt": "Gotowa lada z podświetlanym frontem"
+        },
+        {
+          "src": "viz_3d/ren_1.png",
+          "alt": "Wejście do lokalu po remoncie"
+        },
+        {
+          "src": "marbella/photo_2023-03-27_15-38-56.png",
+          "alt": "Gotowa witryna z wypiekami"
+        }
+      ]
+    }
+  ]
+}

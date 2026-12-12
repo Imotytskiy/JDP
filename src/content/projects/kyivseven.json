@@ -1,0 +1,58 @@
+{
+  "title": "Apartment Seven",
+  "location": "Kijów, Ukraina",
+  "year": "",
+  "type": "Apartament",
+  "order": 7,
+  "summary": "Wnętrza mieszkania Seven w Kijowie. Zobacz strefę dzienną, sypialnię i rozwiązania do przechowywania.",
+  "cover": {
+    "src": "kyivseven/1.jpg",
+    "alt": "Neutralna sypialnia z tapicerowanym zagłówkiem"
+  },
+  "paragraphs": [
+    "Galeria mieszkania Seven pokazuje jasny salon i jadalnię z drewnianym stołem. Zielona zabudowa w przedpokoju oraz wydzielona garderoba porządkują strefę wejściową."
+  ],
+  "groups": [
+    {
+      "title": "Galeria wnętrz",
+      "photos": [
+        {
+          "src": "kyivseven/11.jpg",
+          "alt": "Zielona zabudowa w przedpokoju"
+        },
+        {
+          "src": "kyivseven/3.jpg",
+          "alt": "Garderoba z drążkiem i półkami"
+        },
+        {
+          "src": "kyivseven/4.jpg",
+          "alt": "Garderoba z pralką i suszarką"
+        },
+        {
+          "src": "kyivseven/6.jpg",
+          "alt": "Jadalnia z plecioną lampą i roślinami"
+        },
+        {
+          "src": "kyivseven/7.jpg",
+          "alt": "Stół przy oknie i jasna sofa w tle"
+        },
+        {
+          "src": "kyivseven/13.jpg",
+          "alt": "Salon z narożnikiem i ciemnymi stolikami"
+        },
+        {
+          "src": "kyivseven/14.jpg",
+          "alt": "Ściana telewizyjna z czarną dekoracją"
+        },
+        {
+          "src": "kyivseven/12.jpg",
+          "alt": "Widok korytarza z podświetleniem"
+        },
+        {
+          "src": "kyivseven/8.jpg",
+          "alt": "Jadalnia z drewnianym stołem w popołudniowym świetle"
+        }
+      ]
+    }
+  ]
+}

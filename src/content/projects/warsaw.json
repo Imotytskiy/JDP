@@ -1,0 +1,69 @@
+{
+  "title": "Forest House",
+  "location": "Warszawa, Polska",
+  "year": "2023–2024",
+  "type": "Dom prywatny",
+  "order": 0,
+  "summary": "Projekt wnętrza domu w lesie pod Warszawą. Jasne materiały, naturalne drewno i kominek tworzą przytulną przestrzeń.",
+  "cover": {
+    "src": "warsaw/3.jpg",
+    "alt": "Jasna ściana z telewizorem, kominek i duże okno w salonie domu pod Warszawą"
+  },
+  "paragraphs": [
+    "Wnętrze domu położonego w lesie to nowoczesny styl z akcentem na przytulność. Jest utrzymane w jasnych, neutralnych barwach, co tworzy wrażenie lekkości i przestronności. Dominują odcienie beżu, jasnej szarości i bieli, które nadają wnętrzu spokój i harmonię. Wykorzystanie naturalnych materiałów, takich jak drewno i tkaniny z motywami przyrodniczymi podkreśla związek z otaczającą przyrodą. Kominek – stanowi centralny element wnętrza, a jego wykończenie w naturalnych, spokojnych odcieniach dodaje ciepła i przytulności.",
+    "Wnętrze łączy elegancki minimalizm z ciepłymi, przytulnymi elementami, co czyni je idealnym do domu w lesie."
+  ],
+  "groups": [
+    {
+      "title": "Wnętrza Forest House",
+      "photos": [
+        {
+          "src": "warsaw/8.jpg",
+          "alt": "Salon ze strefą wypoczynku i widokiem na drzewa",
+          "wide": true
+        },
+        {
+          "src": "warsaw/3.jpg",
+          "alt": "Ściana telewizyjna i kominek przy wysokim oknie"
+        },
+        {
+          "src": "warsaw/6.jpg",
+          "alt": "Salon z jadalnią, przeszklonym wyjściem i drewnianymi schodami"
+        },
+        {
+          "src": "warsaw/5.jpg",
+          "alt": "Jadalnia z okrągłym stołem i kuchnia w głębi"
+        },
+        {
+          "src": "warsaw/14.jpg",
+          "alt": "Wieczorne oświetlenie jadalni i rozpalony kominek"
+        },
+        {
+          "src": "warsaw/16.jpg",
+          "alt": "Jasna łazienka z podświetlanym lustrem i wnęką prysznicową"
+        },
+        {
+          "src": "warsaw/11.jpg",
+          "alt": "Sypialnia na poddaszu z niebieską ścianą i drzwiami balkonowymi"
+        },
+        {
+          "src": "warsaw/15.jpg",
+          "alt": "Kominek i podświetlana ściana telewizyjna wieczorem",
+          "wide": true
+        },
+        {
+          "src": "warsaw/13.jpg",
+          "alt": "Salon i drewniane schody w wieczornym świetle"
+        },
+        {
+          "src": "warsaw/7.jpg",
+          "alt": "Łazienka w kamiennej tonacji z przeszklonym prysznicem"
+        },
+        {
+          "src": "warsaw/10.jpg",
+          "alt": "Sypialnia na poddaszu z szafkami pod skosem"
+        }
+      ]
+    }
+  ]
+}

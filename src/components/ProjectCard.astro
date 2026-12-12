@@ -1,0 +1,20 @@
+---
+import type { Project } from "../lib/projects";
+import { detailPath, sitePath } from "../lib/site";
+import Photo from "./Photo.astro";
+
+interface Props { project: Project }
+const { id, data } = Astro.props.project;
+---
+<article class="project-card">
+  <a href={sitePath(detailPath(id))}>
+    <div class="card-image"><Photo asset={data.cover.asset} alt="" sizes="(max-width: 700px) 94vw, (max-width: 1460px) 46vw, 680px" /></div>
+    <div class="card-caption">
+      <div>
+        <h3>{data.title}</h3>
+        <p>{data.location} <span aria-hidden="true">·</span> {data.type}</p>
+      </div>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </div>
+  </a>
+</article>

@@ -1,0 +1,41 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactCTA from "../components/ContactCTA.astro";
+import Photo from "../components/Photo.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import { getProjects } from "../lib/projects";
+import { detailPath, sitePath } from "../lib/site";
+
+const projects = (await getProjects()).filter((project) => project.id !== "wizualizacje");
+const featured = projects[0];
+---
+<BaseLayout title="Projektowanie wnętrz i portfolio"
+  description="Portfolio Yulii Mykhailenko. Projekty domów, apartamentów i wnętrz komercyjnych w Polsce, Ukrainie i Hiszpanii."
+  cover={featured.data.cover}>
+  <section class="frame home-hero">
+    <div class="home-intro">
+      <p class="eyebrow eyebrow-line">Projektowanie wnętrz</p>
+      <h1><span>Wnętrza,</span> <span>w których</span> <span>chce się <em>żyć.</em></span></h1>
+      <p>Projektuję domy, apartamenty i lokale, w których codzienne potrzeby spotykają się z naturalnymi materiałami i spokojną formą.</p>
+      <a class="button" href="#projekty">Zobacz projekty <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="home-cover">
+      <a href={sitePath(detailPath(featured.id))} aria-label={`Zobacz projekt ${featured.data.title}`}>
+        <Photo {...featured.data.cover} sizes="(max-width: 850px) 94vw, (max-width: 1460px) 61vw, 880px" priority />
+      </a>
+      <figcaption>
+        <span>{featured.data.title}</span><span>{featured.data.location}</span>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="frame work-section" id="projekty" aria-labelledby="selected-work">
+    <div class="section-title work-title">
+      <h2 id="selected-work">Wybrane projekty</h2>
+      <p>Domy, apartamenty i wnętrza komercyjne</p>
+    </div>
+    <div class="portfolio-grid">
+      {projects.map((project) => <ProjectCard project={project} />)}
+    </div>
+  </section>
+  <ContactCTA />
+</BaseLayout>

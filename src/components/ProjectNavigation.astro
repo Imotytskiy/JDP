@@ -1,0 +1,17 @@
+---
+import type { Project } from "../lib/projects";
+import { detailPath, sitePath } from "../lib/site";
+
+interface Props { previous: Project; next: Project }
+const { previous, next } = Astro.props;
+---
+<nav class="frame project-navigation" aria-label="Więcej projektów">
+  <a href={sitePath(detailPath(previous.id))}>
+    <span class="eyebrow"><span aria-hidden="true">←</span> Poprzedni projekt</span>
+    <strong>{previous.data.title}</strong>
+  </a>
+  <a href={sitePath(detailPath(next.id))}>
+    <span class="eyebrow">Następny projekt <span aria-hidden="true">→</span></span>
+    <strong>{next.data.title}</strong>
+  </a>
+</nav>

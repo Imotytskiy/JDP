@@ -1,0 +1,60 @@
+{
+  "title": "Blue Apartment · Misto Kvitiv",
+  "location": "Kijów, Ukraina",
+  "year": "2021",
+  "type": "Apartament",
+  "order": 5,
+  "summary": "Mieszkanie na wynajem w Kijowie z niebieskimi akcentami, jasną paletą i ponadczasowymi materiałami.",
+  "cover": {
+    "src": "kyiv81ap/3.jpg",
+    "alt": "Jasny salon z ciemną sofą i niebieskim akcentem"
+  },
+  "paragraphs": [
+    "Projekt mieszkania przedstawionego na zdjęciach został wykonany z uwzględnieniem jego przeznaczenia do wynajmu. Przestrzeń została zorganizowana w taki sposób, aby była funkcjonalna i estetycznie atrakcyjna dla potencjalnych najemców. Główny nacisk położono na prostotę i minimalizm, co pozwala lokatorom łatwo dostosować wnętrze do własnych potrzeb.",
+    "Paleta kolorów jest neutralna, z dominacją jasnych tonów, co optycznie powiększa przestrzeń i tworzy wrażenie czystości oraz świeżości. W wykończeniu użyto nowoczesnych materiałów, takich jak lastryko na podłodze w przedpokoju i teksturowane okładziny ścienne.",
+    "Dzięki uniwersalności i atrakcyjności wnętrza, mieszkanie cieszy się dużym zainteresowaniem na rynku wynajmu."
+  ],
+  "groups": [
+    {
+      "title": "Galeria wnętrz",
+      "photos": [
+        {
+          "src": "kyiv81ap/1.jpg",
+          "alt": "Przedpokój z posadzką z lastryka"
+        },
+        {
+          "src": "kyiv81ap/3.jpg",
+          "alt": "Salon z niebieską ścianą i czarną sofą"
+        },
+        {
+          "src": "kyiv81ap/4.jpg",
+          "alt": "Widok z salonu w kierunku jadalni"
+        },
+        {
+          "src": "kyiv81ap/2.jpg",
+          "alt": "Jasna łazienka z okrągłym lustrem"
+        },
+        {
+          "src": "kyiv81ap/7.jpg",
+          "alt": "Jadalnia i kuchnia w ciepłym oświetleniu"
+        },
+        {
+          "src": "kyiv81ap/6.jpg",
+          "alt": "Łóżko z ciemnym zagłówkiem w strefie sypialnej"
+        },
+        {
+          "src": "kyiv81ap/5.jpg",
+          "alt": "Niebieska wnęka na okrycia w przedpokoju"
+        },
+        {
+          "src": "kyiv81ap/8.jpg",
+          "alt": "Łazienka z niebieską okładziną i prysznicem"
+        },
+        {
+          "src": "kyiv81ap/Group 44.png",
+          "alt": "Mozaika niebieskich kwiatów"
+        }
+      ]
+    }
+  ]
+}

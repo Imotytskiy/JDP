@@ -1,0 +1,66 @@
+---
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import "@fontsource-variable/dm-sans/index.css";
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-ext-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
+import "@fontsource/instrument-serif/latin-ext-400-italic.css";
+import "../styles/site.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import defaultImage from "../../images/warsaw/3.jpg";
+import { owner, sitePath } from "../lib/site";
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  cover?: { asset: ImageMetadata; alt: string };
+  project?: boolean;
+}
+
+const { title, description, path = "", cover, project = false } = Astro.props;
+const canonical = new URL(sitePath(path), Astro.site);
+const fullTitle = `${title} | ${owner}`;
+const preview = cover ?? { asset: defaultImage, alt: "Jasny salon Forest House pod Warszawą" };
+const source = preview.asset;
+const image = await getImage({ src: source, width: Math.min(source.width, 1200), format: "jpg", quality: 80 });
+const imageUrl = new URL(image.src, Astro.site);
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": project ? "CreativeWork" : path ? "WebPage" : "WebSite",
+  name: title,
+  url: canonical.href,
+  description,
+  inLanguage: "pl",
+  image: imageUrl.href,
+  creator: { "@type": "Person", name: owner, url: new URL(sitePath(), Astro.site).href },
+};
+---
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ed" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={sitePath("favicon.svg")} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={preview.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll("<", "\\u003c")} />
+  </head>
+  <body>
+    <Header current={path} />
+    <main id="tresc" tabindex="-1"><slot /></main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "title": "Green Apartment · Misto Kvitiv",
+  "location": "Kijów, Ukraina",
+  "year": "2021",
+  "type": "Apartament",
+  "order": 6,
+  "summary": "Funkcjonalne mieszkanie na wynajem w Kijowie. Jasna paleta i zielone akcenty porządkują niewielką przestrzeń.",
+  "cover": {
+    "src": "kyiv118ap/1.jpg",
+    "alt": "Strefa dzienna z zieloną sofą i wnęką na półki"
+  },
+  "paragraphs": [
+    "Projekt mieszkania został wykonany z uwzględnieniem jego przeznaczenia do wynajmu. Przestrzeń została zorganizowana w taki sposób, aby była funkcjonalna, przytulna i estetycznie atrakcyjna dla potencjalnych najemców. Główny nacisk położono na prostotę, funkcjonalność i minimalizm, co pozwala lokatorom łatwo dostosować wnętrze do własnych potrzeb",
+    "Paleta kolorów jest neutralna, z dominacją jasnych tonów, co optycznie powiększa przestrzeń i tworzy wrażenie czystości, przytulności i świeżości."
+  ],
+  "groups": [
+    {
+      "title": "Galeria wnętrz",
+      "photos": [
+        {
+          "src": "kyiv118ap/1.jpg",
+          "alt": "Widok zza zielonej sofy w stronę przedpokoju"
+        },
+        {
+          "src": "kyiv118ap/3.jpg",
+          "alt": "Jadalnia przy szerokim oknie"
+        },
+        {
+          "src": "kyiv118ap/5.jpg",
+          "alt": "Układ otwartej kuchni i strefy sypialnej"
+        },
+        {
+          "src": "kyiv118ap/7.jpg",
+          "alt": "Pralka pod blatem w łazience"
+        },
+        {
+          "src": "kyiv118ap/2.jpg",
+          "alt": "Salon z zieloną sofą przy oknie"
+        },
+        {
+          "src": "kyiv118ap/4.jpg",
+          "alt": "Biała zabudowa kuchenna przy korytarzu"
+        },
+        {
+          "src": "kyiv118ap/6.jpg",
+          "alt": "Ciemniejszy hol z wzorzystą posadzką"
+        },
+        {
+          "src": "kyiv118ap/8.jpg",
+          "alt": "Łazienka z wanną i jasną okładziną"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ContactCTA from "../../components/ContactCTA.astro";
+import { detailPath, sitePath } from "../../lib/site";
+
+const core = ["Konsultacja", "Układ funkcjonalny", "Rozmieszczenie punktów elektrycznych i hydraulicznych"];
+const packages = [
+  { title: "Projekt funkcjonalny", price: "50 zł/m²", scope: [...core, "Moodboard"], pdf: "projekt_funkcjonalny.pdf" },
+  { title: "Projekt koncepcyjny", price: "90 zł/m²", scope: [...core, "Lista materiałów", "Wizualizacje 3D"], pdf: "projekt_koncepcyjny_low.pdf" },
+  { title: "Projekt kompleksowy", price: "100 zł/m²", scope: [...core, "Lista materiałów", "Wizualizacje 3D", "Projekt mebli", "Dokumentacja techniczna dla wykonawców"], pdf: "projekt_kompleksowy_low.pdf" },
+];
+---
+<BaseLayout title="Oferta projektowania wnętrz" path={detailPath("oferta")}
+  description="Zakres i ceny projektów funkcjonalnych, koncepcyjnych i kompleksowych, wizualizacji 3D oraz nadzoru autorskiego.">
+  <div class="frame">
+    <header class="page-intro">
+      <h1>Oferta</h1>
+      <p>Każdy projekt zaczynam od rozmowy o potrzebach i sposobie korzystania z wnętrza. Wybierz zakres prac, który pasuje do Twoich planów.</p>
+    </header>
+    <section aria-labelledby="pakiety">
+      <div class="section-title"><h2 id="pakiety">Pakiety projektowe</h2></div>
+      <div class="services-grid">
+        {packages.map((item) => (
+          <article class="service-card">
+            <h3>{item.title}</h3>
+            <p class="price">{item.price}</p>
+            <ul>{item.scope.map((detail) => <li>{detail}</li>)}</ul>
+            <a class="text-link" href={sitePath(item.pdf)}>Przykład pakietu „{item.title}” <span class="file-type">(PDF)</span></a>
+          </article>
+        ))}
+      </div>
+    </section>
+    <section class="services-extra" aria-labelledby="uslugi">
+      <div class="section-title"><h2 id="uslugi">Dodatkowe usługi</h2></div>
+      <div class="services-grid two-up">
+        <article class="service-card">
+          <h3>Projekt przebudowy</h3>
+          <p class="price">600 zł <span class="file-type">do 60 m²</span></p>
+          <a class="text-link" href={sitePath("plan_przedbudowy_low.pdf")}>Przykładowy plan przebudowy <span class="file-type">(PDF)</span></a>
+        </article>
+        <article class="service-card">
+          <h3>Wizualizacje 3D</h3>
+          <p class="price">50 zł/m²</p>
+          <a class="text-link" href={sitePath(detailPath("wizualizacje"))}>Zobacz przykłady wizualizacji <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card">
+          <h3>Nadzór autorski</h3>
+          <p class="price">Do omówienia indywidualnie</p>
+          <ul>
+            <li>Nadzór nad realizacją i dobór ekip</li>
+            <li>Harmonogram prac, zakupy i zamówienia</li>
+            <li>Odbiór dostaw i stały kontakt telefoniczny</li>
+            <li>Reprezentowanie klienta przed producentami i wykonawcami</li>
+          </ul>
+        </article>
+        <article class="service-card">
+          <h3>Usługa „pod klucz”</h3>
+          <p class="price">od 1800 zł/m²</p>
+          <ul>
+            <li>Projekt kompleksowy i nadzór autorski</li>
+            <li>Prace remontowe, zestawienie materiałów i elementy wykończeniowe</li>
+            <li>Elektryka, urządzenia sanitarne i meble kuchenne</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </div>
+  <ContactCTA />
+</BaseLayout>

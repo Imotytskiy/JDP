@@ -1,0 +1,57 @@
+---
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ContactCTA from "../../components/ContactCTA.astro";
+import Photo from "../../components/Photo.astro";
+import ProjectGallery from "../../components/ProjectGallery.astro";
+import ProjectNavigation from "../../components/ProjectNavigation.astro";
+import { getProjects, type Project } from "../../lib/projects";
+import { detailPath, sitePath } from "../../lib/site";
+
+export const getStaticPaths = (async () => {
+  const entries = await getProjects();
+  const projects = entries.filter((entry) => entry.id !== "wizualizacje");
+  return entries.map((entry) => {
+    const index = projects.indexOf(entry);
+    const previous = projects[(index + projects.length - 1) % projects.length];
+    const next = projects[(index + 1) % projects.length];
+    return { params: { slug: entry.id }, props: { entry, previous, next } };
+  });
+}) satisfies GetStaticPaths;
+
+interface Props { entry: Project; previous: Project; next: Project }
+const { entry, previous, next } = Astro.props;
+const { data } = entry;
+const isService = entry.id === "wizualizacje";
+---
+<BaseLayout title={data.title} description={data.summary} cover={data.cover} path={detailPath(entry.id)} project={!isService}>
+  <div class="frame">
+    <header class="case-heading">
+      <a class="back-link" href={isService ? sitePath(detailPath("oferta")) : sitePath("#projekty")}>
+        <span aria-hidden="true">←</span> {isService ? "Oferta" : "Wszystkie projekty"}
+      </a>
+      <div class="case-title">
+        <h1>{data.title}</h1>
+        {(data.location || data.year) && (
+          <dl class="case-meta">
+            {data.location && <div><dt>Lokalizacja</dt><dd>{data.location}</dd></div>}
+            {data.year && <div><dt>Projekt</dt><dd>{data.year}</dd></div>}
+          </dl>
+        )}
+      </div>
+    </header>
+    <div class="case-cover">
+      <Photo {...data.cover} sizes="(max-width: 1460px) 94vw, 1360px" priority />
+    </div>
+    <section class="case-intro" aria-labelledby="case-intro-title">
+      <div>
+        <p class="eyebrow eyebrow-line">{data.type}</p>
+        <h2 id="case-intro-title">{entry.id === "warsaw" ? "Dom wśród drzew" : isService ? "Zobacz przestrzeń przed remontem" : "O projekcie"}</h2>
+      </div>
+      <div class="prose">{data.paragraphs.map((paragraph) => <p>{paragraph}</p>)}</div>
+    </section>
+  </div>
+  <ProjectGallery groups={data.groups} />
+  {!isService && <ProjectNavigation previous={previous} next={next} />}
+  <ContactCTA />
+</BaseLayout>

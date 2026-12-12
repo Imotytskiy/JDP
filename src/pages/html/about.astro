@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ContactCTA from "../../components/ContactCTA.astro";
+import Photo from "../../components/Photo.astro";
+import Testimonials from "../../components/Testimonials.astro";
+import { detailPath, owner } from "../../lib/site";
+import photo from "../../../images/photo_owner.png";
+
+const portrait = { asset: photo, alt: "Portret Yulii Mykhailenko" };
+---
+<BaseLayout title="O mnie" path={detailPath("about")} cover={portrait}
+  description="Poznaj Yulię Mykhailenko, projektantkę wnętrz i dekoratorkę, oraz przeczytaj opinie klientów studia.">
+  <section class="frame profile">
+    <div class="profile-image"><Photo {...portrait} sizes="(max-width: 700px) 94vw, 37vw" priority /></div>
+    <div class="prose">
+      <p class="eyebrow eyebrow-line">Projektantka wnętrz i dekoratorka</p>
+      <h1>{owner}</h1>
+      <p>Jestem absolwentką International Design School Perspectiva XXI (IIDA) i magistrem inżynierii. Projektuję wnętrza, łącząc estetykę z wiedzą techniczną i funkcjonalnością.</p>
+      <p>Każdy projekt zaczynam od rozmowy o tym, czego klienci potrzebują od swojej przestrzeni i jak chcą w niej żyć. Zależy mi na wnętrzach, które zachowują swój charakter przez lata.</p>
+      <blockquote>„Zapraszam do wspólnego tworzenia przestrzeni, które są przytulne, piękne i funkcjonalne.”</blockquote>
+    </div>
+  </section>
+  <Testimonials />
+  <ContactCTA />
+</BaseLayout>
