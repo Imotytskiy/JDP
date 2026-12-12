@@ -1,0 +1,125 @@
+{
+  "title": "Apartment in Wrocław",
+  "location": "Wrocław, Polska",
+  "year": "2024",
+  "type": "Apartament",
+  "order": 2,
+  "summary": "Renowacja dwupoziomowego apartamentu we Wrocławiu. Spokojne kolory, trwałe materiały i ponowne wykorzystanie wyposażenia.",
+  "cover": {
+    "src": "ap_wroclaw/1_site.png",
+    "alt": "Jasna strefa dzienna dwupoziomowego apartamentu z jadalnią i drewnianą podłogą"
+  },
+  "paragraphs": [
+    "Projekt renowacji dwupoziomowego apartamentu dla młodej rodziny z małymi dziećmi.",
+    "Dla inwestorów ważne było stworzenie przytulnej przestrzeni w spokojnej kolorystyce z wykorzystaniem jak najbardziej trwałych materiałów. Ponieważ inwestorzy chcieli przeprowadzić remont i wprowadzić się w możliwie najkrótszym czasie, zdecydowali się maksymalnie wykorzystać dostępne meble.",
+    "Myślę, że wspólnymi siłami udało nam się stworzyć wnętrze, które w pełni spełnia oczekiwania i potrzeby inwestora."
+  ],
+  "groups": [
+    {
+      "title": "Układ apartamentu",
+      "photos": [
+        {
+          "src": "ap_wroclaw/34_site.png",
+          "alt": "Przekrój wnętrza z układem kuchni i salonu"
+        },
+        {
+          "src": "ap_wroclaw/36_project.png",
+          "alt": "Aksonometryczny rzut dolnego poziomu mieszkania"
+        },
+        {
+          "src": "ap_wroclaw/35_site.png",
+          "alt": "Aksonometryczny rzut górnego poziomu mieszkania"
+        }
+      ]
+    },
+    {
+      "title": "Wnętrza",
+      "photos": [
+        {
+          "src": "ap_wroclaw/1_site.png",
+          "alt": "Panorama jadalni i zabudowy telewizyjnej"
+        },
+        {
+          "src": "ap_wroclaw/10_site.png",
+          "alt": "Panorama salonu z sofą przy schodach"
+        },
+        {
+          "src": "ap_wroclaw/2_site_1.png",
+          "alt": "Salon z kremowym narożnikiem i ażurowymi schodami"
+        },
+        {
+          "src": "ap_wroclaw/kitchen_1_site_1.png",
+          "alt": "Jasne szafki kuchenne w liniowej zabudowie"
+        },
+        {
+          "src": "ap_wroclaw/3_site_1.png",
+          "alt": "Przejście pomiędzy salonem a kuchnią"
+        },
+        {
+          "src": "ap_wroclaw/kitchen_2_site_1.png",
+          "alt": "Widok jadalni od strony kuchennego blatu"
+        },
+        {
+          "src": "ap_wroclaw/4_site_1.png",
+          "alt": "Detal wnęki telewizyjnej"
+        },
+        {
+          "src": "ap_wroclaw/6_site_1.png",
+          "alt": "Jadalnia z tapicerowanymi krzesłami"
+        },
+        {
+          "src": "ap_wroclaw/7_site_1.png",
+          "alt": "Salon z kremową sofą"
+        },
+        {
+          "src": "ap_wroclaw/9_site_1.png",
+          "alt": "Jadalnia na tle kuchni"
+        },
+        {
+          "src": "ap_wroclaw/hall_1_site_1.png",
+          "alt": "Hol z okrągłym lustrem i tapicerowanym siedziskiem"
+        },
+        {
+          "src": "ap_wroclaw/hall_2_site_1.png",
+          "alt": "Hol i schody widziane przez korytarz"
+        },
+        {
+          "src": "ap_wroclaw/night_4_site_1.png",
+          "alt": "Kuchnia i ściana telewizyjna w wieczornym oświetleniu"
+        },
+        {
+          "src": "ap_wroclaw/night_3_site_1.png",
+          "alt": "Kremowa sofa i schody w wieczornym świetle"
+        },
+        {
+          "src": "ap_wroclaw/night_2_site_1.png",
+          "alt": "Zabudowa telewizora po zmroku"
+        },
+        {
+          "src": "ap_wroclaw/night_1_site_1.png",
+          "alt": "Salon i korytarz po zmroku"
+        },
+        {
+          "src": "ap_wroclaw/4_site.png",
+          "alt": "Łazienka z lustrem nad drewnianą szafką"
+        },
+        {
+          "src": "ap_wroclaw/2_site.png",
+          "alt": "Łazienka z wanną i wnękami"
+        },
+        {
+          "src": "ap_wroclaw/3_site.png",
+          "alt": "Szafka łazienkowa i widok na strefę toalety"
+        },
+        {
+          "src": "ap_wroclaw/2_sitepro.png",
+          "alt": "Mała toaleta z owalnym lustrem"
+        },
+        {
+          "src": "ap_wroclaw/1_sitepro.png",
+          "alt": "Przeszklony prysznic w małej łazience"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+---
+import testimonials from "../content/testimonials.json";
+---
+<section class="frame reviews" aria-labelledby="opinie">
+  <div class="section-title"><h2 id="opinie">Opinie klientów</h2></div>
+  {testimonials.map(({ quote, credit }) => (
+    <details class="review">
+      <summary>{credit}</summary>
+      <blockquote>{quote}</blockquote>
+    </details>
+  ))}
+</section>

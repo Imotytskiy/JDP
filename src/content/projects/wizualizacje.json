@@ -1,0 +1,135 @@
+{
+  "title": "Wizualizacje 3D",
+  "location": "",
+  "year": "",
+  "type": "Usługa",
+  "order": 9,
+  "summary": "Wizualizacje 3D wnętrz i elewacji. Zobacz przykłady ujęć dziennych i wieczornych przygotowanych dla klientów.",
+  "cover": {
+    "src": "ap_wroclaw/10_site.png",
+    "alt": "Szeroka wizualizacja salonu przy drewnianych schodach"
+  },
+  "paragraphs": [
+    "Czy chcą Państwo zobaczyć, jak będzie wyglądał Wasz dom w rzeczywistości? Wizualizacja 3D Wam w tym pomoże."
+  ],
+  "groups": [
+    {
+      "title": "Art Bakery & Wine",
+      "photos": [
+        {
+          "src": "viz_3d/out_3_site.png",
+          "alt": "Wizualizacja frontowej elewacji lokalu"
+        },
+        {
+          "src": "viz_3d/out_site.png",
+          "alt": "Wizualizacja wejścia i ogródka"
+        },
+        {
+          "src": "viz_3d/out_2_site.png",
+          "alt": "Wizualizacja stolików na zewnętrznym tarasie"
+        },
+        {
+          "src": "viz_3d/5_site.png",
+          "alt": "Wizualizacja sali w wieczornym świetle"
+        },
+        {
+          "src": "viz_3d/2_site.png",
+          "alt": "Wizualizacja sali z turkusowymi fotelami"
+        },
+        {
+          "src": "viz_3d/1_site.png",
+          "alt": "Wizualizacja witryny cukierniczej i lamp"
+        }
+      ]
+    },
+    {
+      "title": "Apartament we Wrocławiu",
+      "photos": [
+        {
+          "src": "ap_wroclaw/1_site.png",
+          "alt": "Panorama jadalni i zabudowy telewizyjnej"
+        },
+        {
+          "src": "ap_wroclaw/10_site.png",
+          "alt": "Panorama salonu z sofą przy schodach"
+        },
+        {
+          "src": "ap_wroclaw/2_site_1.png",
+          "alt": "Salon z kremowym narożnikiem i ażurowymi schodami"
+        },
+        {
+          "src": "ap_wroclaw/kitchen_1_site_1.png",
+          "alt": "Jasne szafki kuchenne w liniowej zabudowie"
+        },
+        {
+          "src": "ap_wroclaw/3_site_1.png",
+          "alt": "Przejście pomiędzy salonem a kuchnią"
+        },
+        {
+          "src": "ap_wroclaw/kitchen_2_site_1.png",
+          "alt": "Widok jadalni od strony kuchennego blatu"
+        },
+        {
+          "src": "ap_wroclaw/4_site_1.png",
+          "alt": "Detal wnęki telewizyjnej"
+        },
+        {
+          "src": "ap_wroclaw/6_site_1.png",
+          "alt": "Jadalnia z tapicerowanymi krzesłami"
+        },
+        {
+          "src": "ap_wroclaw/7_site_1.png",
+          "alt": "Salon z kremową sofą"
+        },
+        {
+          "src": "ap_wroclaw/9_site_1.png",
+          "alt": "Jadalnia na tle kuchni"
+        },
+        {
+          "src": "ap_wroclaw/hall_1_site_1.png",
+          "alt": "Hol z okrągłym lustrem i tapicerowanym siedziskiem"
+        },
+        {
+          "src": "ap_wroclaw/hall_2_site_1.png",
+          "alt": "Hol i schody widziane przez korytarz"
+        },
+        {
+          "src": "ap_wroclaw/night_4_site_1.png",
+          "alt": "Kuchnia i ściana telewizyjna w wieczornym oświetleniu"
+        },
+        {
+          "src": "ap_wroclaw/night_3_site_1.png",
+          "alt": "Kremowa sofa i schody w wieczornym świetle"
+        },
+        {
+          "src": "ap_wroclaw/night_2_site_1.png",
+          "alt": "Zabudowa telewizora po zmroku"
+        },
+        {
+          "src": "ap_wroclaw/night_1_site_1.png",
+          "alt": "Salon i korytarz po zmroku"
+        },
+        {
+          "src": "ap_wroclaw/4_site.png",
+          "alt": "Łazienka z lustrem nad drewnianą szafką"
+        },
+        {
+          "src": "ap_wroclaw/2_site.png",
+          "alt": "Łazienka z wanną i wnękami"
+        },
+        {
+          "src": "ap_wroclaw/3_site.png",
+          "alt": "Szafka łazienkowa i widok na strefę toalety"
+        },
+        {
+          "src": "ap_wroclaw/2_sitepro.png",
+          "alt": "Mała toaleta z owalnym lustrem"
+        },
+        {
+          "src": "ap_wroclaw/1_sitepro.png",
+          "alt": "Przeszklony prysznic w małej łazience"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+---
+import { getImage } from "astro:assets";
+import type { GalleryGroup } from "../lib/projects";
+import { originalImage } from "../lib/site";
+import Photo from "./Photo.astro";
+
+interface Props { groups: GalleryGroup[] }
+const { groups } = Astro.props;
+const gallery = await Promise.all(groups.map(async ({ title, photos }) => ({
+  title,
+  photos: await Promise.all(photos.map(async (photo) => {
+    const source = photo.asset;
+    const image = await getImage({ src: source, width: Math.min(source.width, 1800), format: "webp", quality: 83 });
+    return { ...photo, view: image.src, wide: photo.wide ?? source.width / source.height > 2.4 };
+  })),
+})));
+---
+<div class="frame gallery" data-gallery>
+  {gallery.map(({ title, photos }, index) => (
+    <section class="gallery-section" aria-labelledby={`gallery-title-${index}`}>
+      <div class="section-title"><h2 id={`gallery-title-${index}`}>{title}</h2></div>
+      <div class="gallery-grid">
+        {photos.map((photo) => (
+          <a class:list={["gallery-item", { "gallery-wide": photo.wide }]} href={originalImage(photo.src)}
+            data-view={photo.view} aria-haspopup="dialog">
+            <Photo asset={photo.asset} alt={photo.alt}
+              sizes={photo.wide ? "(max-width: 1460px) 94vw, 1360px" : "(max-width: 700px) 94vw, (max-width: 1460px) 46vw, 680px"} />
+            <span class="gallery-zoom" aria-hidden="true">+</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+  <dialog class="lightbox" aria-label="Galeria zdjęć">
+    <div class="lightbox-layout">
+      <div class="lightbox-bar">
+        <p data-status aria-live="polite"></p>
+        <button type="button" data-fullscreen hidden>Pełny ekran</button>
+        <button type="button" data-close autofocus>Zamknij <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" data-prev aria-label="Poprzednie zdjęcie">←</button>
+        <figure><figcaption data-caption></figcaption></figure>
+        <button type="button" data-next aria-label="Następne zdjęcie">→</button>
+      </div>
+    </div>
+  </dialog>
+</div>
+<script>
+  import "../scripts/gallery";
+</script>

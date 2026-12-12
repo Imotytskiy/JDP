@@ -1,0 +1,47 @@
+{
+  "title": "Apartment in Valencia",
+  "location": "Valencia, Hiszpania",
+  "year": "2022",
+  "type": "Apartament",
+  "order": 3,
+  "summary": "Jasne i funkcjonalne mieszkanie w centrum Walencji, zaprojektowane z wykorzystaniem dostępnych materiałów i wyposażenia.",
+  "cover": {
+    "src": "valencia/1.jpg",
+    "alt": "Jasny salon z sofami i dużym oknem w apartamencie w Walencji"
+  },
+  "paragraphs": [
+    "Apartamenty znajdują się w samym centrum Walencji, w pobliżu Opery. Życzeniem inwestora było stworzenie przytulnej, jasnej przestrzeni z wykorzystaniem dostępnych materiałów, oświetlenia i mebli przy minimalnym budżecie.",
+    "W rezultacie mieszkanie stało się jasne, przytulne i funkcjonalne."
+  ],
+  "groups": [
+    {
+      "title": "Galeria wnętrz",
+      "photos": [
+        {
+          "src": "valencia/2.jpg",
+          "alt": "Otwarta strefa dzienna z jasną sofą i drewnianą podłogą"
+        },
+        {
+          "src": "valencia/5.jpg",
+          "alt": "Jadalnia pod plecionymi lampami"
+        },
+        {
+          "src": "valencia/6.jpg",
+          "alt": "Biała zabudowa otwartej kuchni"
+        },
+        {
+          "src": "valencia/8.png",
+          "alt": "Salon z dwiema sofami i dużym oknem"
+        },
+        {
+          "src": "valencia/1.jpg",
+          "alt": "Strefa wypoczynku z czarnymi stolikami i roślinami"
+        },
+        {
+          "src": "valencia/7.jpg",
+          "alt": "Korytarz w jasnej tonacji"
+        }
+      ]
+    }
+  ]
+}

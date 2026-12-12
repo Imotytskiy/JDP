@@ -1,0 +1,24 @@
+---
+import { detailPath, owner, sitePath } from "../lib/site";
+
+interface Props { current: string }
+const { current } = Astro.props;
+const pages = [
+  { label: "Portfolio", path: "" },
+  { label: "O mnie", path: detailPath("about") },
+  { label: "Oferta", path: detailPath("oferta") },
+  { label: "Kontakt", path: detailPath("contacts") },
+];
+---
+<a class="skip-link" href="#tresc">Przejdź do treści</a>
+<header class="site-header frame" id="section1">
+  <a class="wordmark" href={sitePath()}>
+    <span>{owner}</span>
+    <span>Studio projektowania wnętrz</span>
+  </a>
+  <nav aria-label="Nawigacja główna">
+    {pages.map(({ label, path }) => (
+      <a href={sitePath(path)} aria-current={current === path ? "page" : undefined}>{label}</a>
+    ))}
+  </nav>
+</header>
